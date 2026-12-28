@@ -1,0 +1,928 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vườn Xanh | Trang chủ</title>
+     <link rel="icon" type="image/png" href="logo3.png">
+
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F9FBF9;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background-color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #2D5A27;
+            margin: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: green;
+            font-weight: bold;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #2D5A27;
+        }
+
+        .account-links {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            white-space: nowrap;
+        }
+
+        .account-links a {
+            text-decoration: none;
+            color: #2D5A27;
+            font-size: 13px;
+            font-weight: bold;
+            padding: 7px 10px;
+            border: 1px solid #2D5A27;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .account-links a:hover {
+            background-color: #2D5A27;
+            color: white;
+        }
+
+        .account-links .register-link {
+            background-color: #2D5A27;
+            color: white;
+        }
+
+        .account-links .register-link:hover {
+            background-color: #467d3c;
+        }
+
+        /* TÌM KIẾM */
+        .search-cart-group {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            flex: 0 0 100%;
+            width: 100%;
+            margin: 12px auto 0;
+        }
+
+        .search-box {
+            width: 340px;
+            max-width: 100%;
+            height: 40px;
+            padding: 0 15px;
+            border: 1px solid #d6e2d2;
+            border-radius: 10px;
+            outline: none;
+            font-size: 16px;
+        }
+
+        .search-box:focus {
+            border-color: #2D5A27;
+        }
+
+        /* BANNER */
+        .banner {
+            background-color: #E8F3E8;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .banner h1 {
+            color: #2D5A27;
+            font-size: 38px;
+        }
+
+        .banner p {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .image-container {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .image-container img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .image-container img:hover {
+            transform: scale(1.3);
+            z-index: 10;
+        }
+
+        /* GIỚI THIỆU THƯƠNG HIỆU */
+        .brand-intro {
+            padding: 65px 7%;
+            background: #ffffff;
+        }
+
+        .intro-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .intro-label {
+            display: inline-block;
+            color: #6b9660;
+            background: #edf5e9;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .intro-heading h2 {
+            color: #2D5A27;
+            font-size: 32px;
+            margin: 18px 0 10px;
+        }
+
+        .intro-subtitle {
+            color: #777;
+            font-size: 16px;
+        }
+
+        .intro-line {
+            width: 65px;
+            height: 3px;
+            background: #80a875;
+            margin: 20px auto;
+            border-radius: 5px;
+        }
+
+        .intro-content {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr;
+            gap: 45px;
+            align-items: center;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        .intro-story h3 {
+            color: #2D5A27;
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+
+        .intro-story p {
+            color: #5d685b;
+            font-size: 15px;
+            line-height: 1.9;
+            text-align: justify;
+            margin-bottom: 13px;
+        }
+
+        .intro-quote {
+            background: linear-gradient(135deg, #e8f3e5, #f7faf4);
+            border-radius: 18px;
+            padding: 35px;
+            text-align: center;
+            border: 1px solid #dcebd7;
+        }
+
+        .intro-quote span {
+            color: #75a36a;
+            font-size: 75px;
+            line-height: 0.8;
+            font-family: Georgia, serif;
+        }
+
+        .intro-quote h3 {
+            color: #2D5A27;
+            font-size: 22px;
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        .intro-quote p {
+            color: #78946f;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-top: 25px;
+        }
+
+        /* GIÁ TRỊ THƯƠNG HIỆU */
+        .intro-values {
+            max-width: 1150px;
+            margin: 55px auto 0;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .value-item {
+            text-align: center;
+            padding: 25px 15px;
+            background: #f8fbf6;
+            border: 1px solid #e6eee2;
+            border-radius: 14px;
+            transition: 0.3s;
+        }
+
+        .value-item:hover {
+    transform: scale(1.08);
+}
+
+        .value-icon {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .value-item h3 {
+            color: #2D5A27;
+            font-size: 16px;
+        }
+
+        .value-item p {
+            color: #6b7568;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .intro-bottom {
+            text-align: center;
+            margin: 55px auto 0;
+            padding: 35px 20px;
+            background: #2D5A27;
+            color: white;
+            border-radius: 16px;
+            max-width: 1150px;
+        }
+
+        .intro-bottom h3 {
+            font-size: 23px;
+        }
+
+        .intro-bottom p {
+            line-height: 1.8;
+        }
+
+        .intro-bottom a {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 13px 24px;
+            background: white;
+            color: #2D5A27;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .intro-bottom a:hover {
+            background: #e8f3e5;
+        }
+
+        /* SẢN PHẨM */
+        .products {
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .products h2 {
+            color: #2D5A27;
+        }
+
+        .filter button {
+            padding: 10px 18px;
+            margin: 5px;
+            border: none;
+            background-color: #E8F3E8;
+            color: #2D5A27;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .filter button:hover {
+            background-color: #2D5A27;
+            color: white;
+        }
+
+        .product-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .product {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+            transition: 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+        }
+
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .product h3 {
+            color: #2D5A27;
+        }
+
+        .price {
+            color: #e07832;
+            font-weight: bold;
+        }
+
+        .product button {
+            background-color: #2D5A27;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .product button:hover {
+            background-color: #467d3c;
+        }
+
+        /* LỢI ÍCH */
+        .benefits {
+            background-color: #E8F3E8;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .benefit-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .benefit {
+    padding: 20px;
+    background-color: white;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.benefit:hover {
+    transform: scale(1.05);
+}
+
+.benefit img {
+    width: 100%;
+    max-width: 180px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+        /* FOOTER */
+        footer {
+            background-color: #174d32;
+            color: white;
+            text-align: center;
+            padding: 35px 50px 15px;
+        }
+
+        footer a {
+            color: #c2efc9;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* RESPONSIVE */
+        @media screen and (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .intro-content {
+                grid-template-columns: 1fr;
+            }
+
+            .intro-values {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .intro-heading h2 {
+                font-size: 25px;
+            }
+
+            .benefit-list {
+                grid-template-columns: 1fr;
+            }
+
+            .banner h1 {
+                font-size: 28px;
+            }
+
+            .product-list {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .brand-intro {
+                padding: 40px 20px;
+            }
+
+            .search-cart-group {
+                flex-wrap: wrap;
+            }
+
+            footer {
+                padding: 30px 20px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .intro-values {
+                grid-template-columns: 1fr;
+            }
+
+            .product-list {
+                grid-template-columns: 1fr;
+            }
+
+            .image-container img {
+                width: 120px;
+                height: 120px;
+            }
+
+            .banner {
+                padding: 45px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div style="scale: 130%; margin-top: 10px;">
+            <a href="index.html" style="text-decoration: none; color: inherit;">
+                <h2>
+                    <img src="logo.jpg" width="50px" height="50px"
+                         style="vertical-align: middle;">
+                    Vườn Xanh
+                </h2>
+            </a>
+        </div>
+
+        <nav>
+            <a style="margin-right: 40px; padding-right: 15px; border-right: 3px solid darkgreen;" href="index.html">Trang chủ</a>
+
+            <a style="margin-right: 40px; padding-right: 15px; border-right: 3px solid darkgreen;" href="#gioithieuu">Giới thiệu</a>
+
+            <a style="margin-right: 40px; padding-right: 15px; border-right: 3px solid darkgreen;" href="#sanpham">Sản phẩm</a>
+
+            <a style="margin-right: 40px; padding-right: 15px; border-right: 3px solid darkgreen;" href="chamsoccay.html">Chăm sóc cây</a>
+
+            <a href="lienhe.html">Liên hệ</a>
+        </nav>
+
+        <div class="account-links" style="scale: 130%; margin-right: 20px; margin-top: 15px;">
+            <a href="dangnhap.html">Đăng nhập</a>
+            <a href="dangky.html" class="register-link">Đăng ký</a>
+        </div>
+
+        <div class="search-cart-group">
+            <input type="search"
+                   id="timkiem"
+                   placeholder="Tìm kiếm cây cảnh..."
+                   class="search-box"
+                   aria-label="Tìm kiếm cây cảnh"><a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDBTQ5tJLM1OO8fxFDLqCbqTxzOMDLMt2tlKgP9mpy7A&s=10" alt="" width="40px" style="border-radius: 15px;"></a>
+        </div>
+
+    </header>
+
+    <!-- NỘI DUNG CHÍNH -->
+    <main>
+
+        <!-- BANNER -->
+        <section class="banner">
+
+            <div class="image-container">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUtl8VVcWVsDYONGpqtmH4sh6hHkaUi6NKMeY1KaIrpcbADXXv6GYmK-Cg&s=10" alt="Cây cảnh">
+
+                <img src="https://media.namdigital.vn/trieudien/2025/01/Net-dep-tinh-hoa-tu-ban-tay-con-nguoi-va-su-song-dong-cua-thien-nhien-1-1024x768.jpg" alt="Thiên nhiên">
+
+                <img src="https://hnm.1cdn.vn/2025/08/23/31c3a9ba16/cay-canh.jpg" alt="Cây cảnh">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHGBdSqOA5yQCbiy5ydzfY_VHgO664iFESbAVjOaOtpGAe6L7OLIBKBw&s=10" alt="Cây xanh">
+
+                <img src="https://images2.thanhnien.vn/528068263637045248/2026/9/7/tnw-d62a4873-1788786015191720287364.jpg" alt="Cây cảnh">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVUXf5QWIZXE5vumZiEdk3-iwogv4e3Y3azeOTfKiVWQ&s=10" alt="Cây xanh">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1VP_Wg-6eUC0YxOiOZlnN1K1EOSTS6NXeCfKZY_cLUuI9u7BzTcOjmoHP&s=10" alt="Thiên nhiên">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE2h2VBYrgZwrOC7Bkq90Kd_v63fobnAmji9v59YwrJw&s=10" alt="Cây cảnh">
+
+            </div>
+
+            <h1>Nghệ thuật từ thiên nhiên</h1>
+
+            <h2><small>Gieo sắc xanh – Kiến tạo không gian sống</small></h2>
+
+            <p>
+                Khám phá thế giới cây cảnh xanh tươi, đa dạng và đầy sức sống.
+                <br>
+                Chúng tôi mang đến những chậu cây đẹp, giúp tô điểm không gian,
+                tạo cảm giác thư giãn và gần gũi với thiên nhiên mỗi ngày.
+            </p>
+
+        </section>
+
+        <!-- GIỚI THIỆU THƯƠNG HIỆU -->
+        <section class="brand-intro" id="gioithieuu">
+
+            <div class="intro-heading">
+
+                <span class="intro-label">WELCOME TO VƯỜN XANH</span>
+
+                <h2>Một Chút Xanh – Một Chút Bình Yên</h2>
+
+                <p class="intro-subtitle">
+                    Nơi thiên nhiên gặp gỡ không gian sống hiện đại.
+                </p>
+
+                <div class="intro-line"></div>
+
+            </div>
+
+            <div class="intro-content">
+
+                <div class="intro-story">
+
+                    <h3>Câu chuyện của Vườn Xanh</h3>
+
+                    <p>
+                        Giữa nhịp sống hiện đại và bận rộn, đôi khi chúng ta
+                        cần một khoảng không gian nhỏ để thư giãn, nghỉ ngơi
+                        và tìm lại sự cân bằng. Đó cũng chính là lý do Vườn
+                        Xanh ra đời.
+                    </p>
+
+                    <p>
+                        Vườn Xanh mong muốn mang vẻ đẹp của thiên nhiên đến
+                        gần hơn với mọi người thông qua những chậu cây cảnh
+                        đa dạng, xinh xắn và phù hợp với nhiều phong cách
+                        không gian khác nhau.
+                    </p>
+
+                    <p>
+                        Chúng tôi tin rằng một chậu cây nhỏ không chỉ làm
+                        đẹp căn phòng mà còn góp phần tạo nên nguồn cảm hứng,
+                        sự thư thái và cảm giác gần gũi với thiên nhiên
+                        trong cuộc sống mỗi ngày.
+                    </p>
+
+                </div>
+
+                <div class="intro-quote">
+
+                    <span>“</span>
+
+                    <h3>
+                        Đưa thiên nhiên vào từng góc nhỏ, vun đắp sự bình yên
+                        trong mỗi ngôi nhà.
+                    </h3>
+
+                    <p>VƯỜN XANH – GREEN LIVING</p>
+
+                </div>
+
+            </div>
+
+            <!-- GIÁ TRỊ THƯƠNG HIỆU -->
+            <div class="intro-values">
+
+                <div class="value-item">
+                    <div class="value-icon">🌱</div>
+                    <h3>Gần gũi thiên nhiên</h3>
+                    <p>Mang sắc xanh và sức sống tự nhiên đến mọi không gian.</p>
+                </div>
+
+                <div class="value-item">
+                    <div class="value-icon">✅</div>
+                    <h3>Đa dạng lựa chọn</h3>
+                    <p>Nhiều loại cây cảnh phù hợp với sở thích và nhu cầu.</p>
+                </div>
+
+                <div class="value-item">
+                    <div class="value-icon">💚</div>
+                    <h3>Chăm sóc tận tâm</h3>
+                    <p>Đồng hành cùng bạn trong quá trình lựa chọn và chăm sóc cây.</p>
+                </div>
+
+                <div class="value-item">
+                    <div class="value-icon">🏡</div>
+                    <h3>Không gian sống xanh</h3>
+                    <p>Góp phần tạo nên môi trường sống hài hòa và đầy cảm hứng.</p>
+                </div>
+
+            </div>
+
+            <div class="intro-bottom">
+
+                <h3>Bắt đầu hành trình sống xanh cùng Vườn Xanh!</h3>
+
+                <p>
+                    Hãy để mỗi chiếc lá, mỗi chậu cây trở thành một điểm nhấn
+                    xanh tươi trong không gian sống của bạn.
+                </p>
+
+                <a href="#sanpham">
+                    KHÁM PHÁ BỘ SƯU TẬP CÂY CẢNH →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- DANH SÁCH SẢN PHẨM -->
+        <section class="products" id="sanpham">
+
+            <h2>SẢN PHẨM CỦA CHÚNG TÔI</h2>
+
+            <p>Chọn cho mình một chậu cây yêu thích nhé!</p>
+        
+            <!-- CÁC SẢN PHẨM -->
+            <div class="product-list">
+
+                <article class="product">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOK4bsDTES_b5A0qlXld6EIE7BxHyB7ICEJYv9IX4uCg&s=10" alt="Cây Kim Tiền">
+
+                    <h3>Cây Kim Tiền</h3>
+
+                    <p class="price">150.000đ</p>
+
+                    <button>Thêm vào giỏ</button>
+
+                </article>
+
+                <article class="product">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-V6qwO27rZIQ99yBdqkFVj1uJZp50NZ9tzDAIDlKjmw&s=10" alt="Cây Lưỡi Hổ">
+
+                    <h3>Cây Lưỡi Hổ</h3>
+
+                    <p class="price">120.000đ</p>
+
+                    <button>Thêm vào giỏ</button>
+
+                </article>
+
+                <article class="product">
+
+                    <img src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=500" alt="Sen Đá">
+
+                    <h3>Sen Đá</h3>
+
+                    <p class="price">50.000đ</p>
+
+                    <button>Thêm vào giỏ</button>
+
+                </article>
+
+                <article class="product">
+
+                    <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=500" alt="Trầu Bà">
+
+                    <h3>Cây Trầu Bà</h3>
+
+                    <p class="price">90.000đ</p>
+
+                    <button>Thêm vào giỏ</button>
+
+                </article>
+
+                <article class="product">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcVbWCbd8tL-ePLJ_lV6-ATxbpEfZMnUpWagM631ruTg&s=10" alt="Cây Phát Tài">
+
+                    <h3>Cây Phát Tài</h3>
+
+                    <p class="price">180.000đ</p>
+
+                    <button>Thêm vào giỏ</button>
+
+                </article>
+
+                <article class="product">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_3qsSNjTnVO8KXsHu34fsQLmW1g1pG955R0Ja2LXml8OD0oLIFAs1354&s=10" alt="Cây Mini">
+
+                    <h3>Cây Mini</h3>
+
+                    <p class="price">70.000đ</p>
+
+                    <button>Thêm vào giỏ</button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- LỢI ÍCH -->
+       <section class="benefits" id="chamsoc">
+
+    <h2 style="margin-bottom: 50px;scale: 130%;"><font color="green">VÌ SAO CHỌN VƯỜN XANH?</font></h2>
+
+    <div class="benefit-list">
+
+        <div class="benefit">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFn3l8MsptnuS6KibPKhL2Zs_IV-FfO02ZbbT_ltgvHg&s=10" alt="Cây khỏe mạnh">
+
+            <h3>🌱 Cây khỏe mạnh</h3>
+
+            <p>Cây được chăm sóc kỹ càng trước khi giao đến khách hàng.</p>
+        </div>
+
+        <div class="benefit">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8bUPcQTNKWzfOJR0uOEEE0MwMgF2_qFFvAUfdg7g67g&s=10" alt="Giao hàng tận nơi">
+
+            <h3>🚚 Giao hàng tận nơi</h3>
+
+            <p>Đóng gói cẩn thận và giao cây đến tận nhà.</p>
+        </div>
+
+        <div class="benefit">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-TeXTZg_XAYTMKgZWdC92UzIxqy2Yeqz68teCByWRHA&s=10" alt="Tư vấn chăm sóc">
+
+            <h3>💚 Tư vấn chăm sóc</h3>
+
+            <p>Hỗ trợ hướng dẫn cách chăm sóc cây phù hợp.</p>
+        </div>
+
+    </div>
+
+</section>
+    </main>
+
+    <!-- FOOTER -->
+    <br>
+
+    <footer id="lienhe">
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+
+            <!-- THÔNG TIN THƯƠNG HIỆU -->
+            <div style="min-width: 220px;">
+
+                <div style="background-color: white; width: fit-content; border-radius: 50px; padding: 5px 15px;">
+
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+
+                        <h2 style="margin: 5px;">
+
+                            <img src="logo.jpg" width="50px" height="50px"
+                                 style="vertical-align: middle;">
+
+                            <font color="green">Vườn Xanh</font>
+
+                        </h2>
+
+                    </a>
+
+                </div>
+
+                <p style="color: #d5ead9;">
+                    <b>Không gian xanh – Cuộc sống lành mạnh</b>
+                </p>
+
+                <p>Mang thiên nhiên đến gần hơn với mọi người.</p>
+
+                <p>Chăm sóc cây xanh, nuôi dưỡng không gian sống.</p>
+
+            </div>
+
+            <!-- THÔNG TIN LIÊN HỆ -->
+            <div style="min-width: 220px;">
+
+                <h3 style="color: #a8e6b5;">THÔNG TIN LIÊN HỆ</h3>
+
+                <p>📍 Địa chỉ: TP. Hồ Chí Minh</p>
+
+                <p>☎ Điện thoại: 0123 456 789</p>
+
+                <p>✉ Email: vuonxanh@gmail.com</p>
+
+                <p>🕒 Thời gian làm việc: 08:00 – 17:30</p>
+
+            </div>
+
+            <!-- GIỚI THIỆU -->
+            <div style="min-width: 180px;">
+
+                <h3 style="color: #a8e6b5;">VỀ VƯỜN XANH</h3>
+
+                <p>Chuyên mục cây xanh</p>
+
+                <p>Tư vấn chăm sóc cây</p>
+
+                <p>Chia sẻ kiến thức thiên nhiên</p>
+
+                <p>Góc sống xanh mỗi ngày</p>
+
+            </div>
+
+            <!-- KẾT NỐI -->
+            <div style="min-width: 180px;">
+
+                <h3 style="color: #a8e6b5;">KẾT NỐI VỚI CHÚNG TÔI</h3>
+
+                <p>🌿 Theo dõi Vườn Xanh tại:</p>
+
+                <p>
+                    <a href="https://www.facebook.com/?locale=vi_VN" target="_blank">
+                        Facebook
+                    </a>
+                </p>
+
+                <p>
+                    <a href="https://www.instagram.com/" target="_blank">
+                        Instagram
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid #6c9b7a; margin-top: 25px;">
+
+        <div style="text-align: center;">
+
+            <p style="color: #c2efc9;">
+                🌱 Cảm ơn bạn đã đồng hành cùng Vườn Xanh!
+            </p>
+
+            <small style="color: #d5ead9;">
+                © 2026 Vườn Xanh. All rights reserved.
+                <br>
+                Designed and developed by Vuon Xanh
+            </small>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
