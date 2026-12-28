@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Vườn Xanh | Chăm sóc cây </title>
+     <link rel="icon" type="image/png" href="logo3.png">
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #F9FBF9;
+        }
+
+        /* Phần đầu trang */
+        header {
+            background-color: white;
+            padding:  15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #2D5A27;margin: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: green;
+        }
+
+        /* Banner */
+        .banner {
+            background-color: #E8F3E8;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .banner h1 {
+            color: #2D5A27;
+        }
+
+        /* Nội dung */
+        .noidung {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .danhsach {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        /* Từng loại cây */
+        .cay {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+            text-align: left;
+        }
+
+        .cay h2 {
+            color: #2D5A27;
+            text-align: center;
+        }
+
+        .cay p {
+            line-height: 1.6;
+        }
+
+        .cay button {
+            background-color: #2D5A27;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .cay button:hover {
+            background-color: #477C3D;
+        }
+
+        /* Phần hướng dẫn thêm */
+        .luuy {
+            background-color: #E8F3E8;
+            padding: 25px;
+            margin: 30px;
+            border-radius: 10px;
+        }
+
+        /* Cuối trang */
+        footer {
+            background-color: #2D5A27;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Giao diện điện thoại */
+        @media screen and (max-width: 600px) {
+
+            header {
+                flex-direction: column;
+            }
+
+            .danhsach {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Đầu trang -->
+    <header>
+
+          <a href="index.html" style="text-decoration: none; color: inherit;">
+    <h2>
+        <img src="logo.jpg" width="50px" height="50px"
+             style="vertical-align: middle;">
+        Vườn Xanh
+    </h2>
+</a>
+
+        <nav>
+    <a style="margin-right: 40px; padding-right: 15px; border-right: 3px solid darkgreen; color: green; font-weight: bold;" href="index.html">Trang chủ</a>
+
+    <a style="color: green; font-weight: bold;" href="lienhe.html">Liên hệ</a>
+</nav>
+
+    </header>
+
+
+    <!-- Banner -->
+    <div class="banner">
+
+        <h1>HƯỚNG DẪN CHĂM SÓC CÂY</h1>
+
+        <p>
+            Chăm sóc cây đúng cách để cây luôn xanh tốt
+            và phát triển khỏe mạnh.
+        </p>
+
+    </div>
+
+
+    <!-- Danh sách cây -->
+    <div class="noidung">
+
+        <h1>CHĂM SÓC 6 LOẠI CÂY CỦA VƯỜN XANH</h1>
+
+        <p>
+            Hãy tìm hiểu cách chăm sóc từng loại cây
+            để khu vườn của bạn luôn xanh tươi.
+        </p>
+
+
+        <div class="danhsach">
+
+
+            <!-- Cây Kim Tiền -->
+            <div class="cay">
+
+                <h2>🌱 Cây Kim Tiền</h2>
+
+                <p><b>Ánh sáng:</b> Đặt cây ở nơi sáng, tránh nắng gắt trực tiếp.</p>
+
+                <p><b>Tưới nước:</b> Chỉ tưới khi đất đã khô gần hết.</p>
+
+                <p><b>Đất trồng:</b> Nên dùng đất tơi xốp, thoát nước tốt.</p>
+
+                <p><b>Lưu ý:</b> Không tưới quá nhiều nước vì dễ làm thối rễ.</p>
+
+            </div>
+
+
+            <!-- Cây Lưỡi Hổ -->
+            <div class="cay">
+
+                <h2>🌿 Cây Lưỡi Hổ</h2>
+
+                <p><b>Ánh sáng:</b> Có thể sống ở nơi ít sáng, thích hợp nhất là nơi có ánh sáng gián tiếp.</p>
+
+                <p><b>Tưới nước:</b> Chỉ tưới khi đất khô hoàn toàn.</p>
+
+                <p><b>Đất trồng:</b> Chọn đất thoát nước tốt.</p>
+
+                <p><b>Lưu ý:</b> Không để cây bị úng nước.</p>
+
+            </div>
+
+
+            <!-- Sen Đá -->
+            <div class="cay">
+
+                <h2>🌵 Sen Đá</h2>
+
+                <p><b>Ánh sáng:</b> Cần nơi có nhiều ánh sáng, có thể nhận nắng nhẹ.</p>
+
+                <p><b>Tưới nước:</b> Tưới khi đất đã khô hoàn toàn.</p>
+
+                <p><b>Đất trồng:</b> Sử dụng đất trồng sen đá có khả năng thoát nước tốt.</p>
+
+                <p><b>Lưu ý:</b> Không để nước đọng lâu trong lá và chậu.</p>
+
+            </div>
+
+
+            <!-- Cây Trầu Bà -->
+            <div class="cay">
+
+                <h2>🍃 Cây Trầu Bà</h2>
+
+                <p><b>Ánh sáng:</b> Đặt cây ở nơi có ánh sáng nhẹ, tránh nắng gắt.</p>
+
+                <p><b>Tưới nước:</b> Tưới khi lớp đất mặt bắt đầu khô.</p>
+
+                <p><b>Đất trồng:</b> Chọn đất tơi xốp và giữ ẩm vừa phải.</p>
+
+                <p><b>Lưu ý:</b> Thường xuyên lau lá để cây sạch và dễ hấp thụ ánh sáng.</p>
+
+            </div>
+
+
+            <!-- Cây Phát Tài -->
+            <div class="cay">
+
+                <h2>🌳 Cây Phát Tài</h2>
+
+                <p><b>Ánh sáng:</b> Đặt cây ở nơi sáng, có ánh sáng gián tiếp.</p>
+
+                <p><b>Tưới nước:</b> Tưới khi lớp đất phía trên bắt đầu khô.</p>
+
+                <p><b>Đất trồng:</b> Nên chọn đất tơi xốp, thoát nước tốt.</p>
+
+                <p><b>Lưu ý:</b> Không để cây ở nơi quá tối trong thời gian dài.</p>
+
+            </div>
+
+
+            <!-- Cây Mini -->
+            <div class="cay">
+
+                <h2>🪴 Cây Mini</h2>
+
+                <p><b>Ánh sáng:</b> Đặt cây ở nơi thoáng mát, có ánh sáng phù hợp với loại cây.</p>
+
+                <p><b>Tưới nước:</b> Kiểm tra độ ẩm của đất trước khi tưới.</p>
+
+                <p><b>Đất trồng:</b> Sử dụng đất phù hợp với từng loại cây mini.</p>
+
+                <p><b>Lưu ý:</b> Không nên tưới quá nhiều nước và cần vệ sinh lá thường xuyên.</p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- Những lưu ý chung -->
+    <div class="luuy">
+
+        <h2>💚 MỘT SỐ LƯU Ý KHI CHĂM SÓC CÂY</h2>
+
+        <p>1. Không nên tưới nước quá nhiều cho cây.</p>
+
+        <p>2. Đặt cây ở nơi có ánh sáng phù hợp.</p>
+
+        <p>3. Thường xuyên kiểm tra lá và đất trồng.</p>
+
+        <p>4. Cắt bỏ những lá bị vàng hoặc khô.</p>
+
+        <p>5. Chọn chậu có lỗ thoát nước để tránh ngập úng.</p>
+
+    </div>
+
+
+    <!-- Footer -->
+       <br>
+<footer id="lienhe" style="background-color: #174d32; padding: 35px 50px 15px; color: #ffffff;">
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+
+        <!-- Thông tin thương hiệu -->
+        <div style="min-width: 220px;">
+            <div style="background-color: white; width: fit-content; border-radius: 50px; padding: 5px 15px;">
+                <a href="index.html" style="text-decoration: none; color: inherit;">
+                    <h2 style="margin: 5px;">
+                        <img src="logo.jpg" width="50px" height="50px"
+                             style="vertical-align: middle;">
+                        <font color="green">Vườn Xanh</font>
+                    </h2>
+                </a>
+            </div>
+
+            <p style="color: #d5ead9;"><b>Không gian xanh – Cuộc sống lành mạnh</b></p>
+            <p>Mang thiên nhiên đến gần hơn với mọi người.</p>
+            <p>Chăm sóc cây xanh, nuôi dưỡng không gian sống.</p>
+        </div>
+
+        <!-- Thông tin liên hệ -->
+        <div style="min-width: 220px;">
+            <h3 style="color: #a8e6b5;">THÔNG TIN LIÊN HỆ</h3>
+            <p>📍 Địa chỉ: TP. Hồ Chí Minh</p>
+            <p>☎ Điện thoại: 0123 456 789</p>
+            <p>✉ Email: vuonxanh@gmail.com</p>
+            <p>🕒 Thời gian làm việc: 08:00 – 17:30</p>
+        </div>
+
+        <!-- Giới thiệu -->
+        <div style="min-width: 180px;">
+            <h3 style="color: #a8e6b5;">VỀ VƯỜN XANH</h3>
+            <p>Chuyên mục cây xanh</p>
+            <p>Tư vấn chăm sóc cây</p>
+            <p>Chia sẻ kiến thức thiên nhiên</p>
+            <p>Góc sống xanh mỗi ngày</p>
+        </div>
+
+        <!-- Kết nối -->
+        <div style="min-width: 180px;">
+            <h3 style="color: #a8e6b5;">KẾT NỐI VỚI CHÚNG TÔI</h3>
+            <p>🌿 Theo dõi Vườn Xanh tại:</p>
+            <p>
+                <a href="https://www.facebook.com/?locale=vi_VN" target="_blank"
+                   style="color: #c2efc9; text-decoration: none;">
+                   Facebook
+                </a>
+            </p>
+            <p>
+                <a href="https://www.instagram.com/" target="_blank"
+                   style="color: #c2efc9; text-decoration: none;">
+                   Instagram
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+    <hr style="border: 0; border-top: 1px solid #6c9b7a; margin-top: 25px;">
+
+    <div style="text-align: center;">
+        <p style="color: #c2efc9;">🌱 Cảm ơn bạn đã đồng hành cùng Vườn Xanh!</p>
+
+        <small style="color: #d5ead9;">
+            © 2026 Vườn Xanh. All rights reserved.
+            <br>
+            Designed and developed by Vuon Xanh
+        </small>
+    </div>
+
+</footer>
+
+
+</body>
+</html>
